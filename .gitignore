@@ -95,3 +95,6 @@ yarn-error.log*
 # ==========================
 .python-version
 poetry.toml
+
+# Celery Beat
+backend/celerybeat-schedule*
