@@ -11,7 +11,7 @@ env = environ.Env(
 environ.Env.read_env(str(BASE_DIR.parent / ".env"))
 
 # Active environment
-DJANGO_ENV = env("DJANGO_ENV", default="dev")  # "dev" | "prod" | "test"
+DJANGO_ENV = env("DJANGO_ENV", default="dev")
 
 SECRET_KEY = env("SECRET_KEY", default="unsafe-secret-key-change-me")
 DEBUG = env.bool("DEBUG", default=(DJANGO_ENV == "dev"))
