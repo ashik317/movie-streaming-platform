@@ -17,7 +17,6 @@ urlpatterns = [
     # App routes
     path("api/v1/core/", include("apps.core.urls")),
     path("api/v1/auth/", include("apps.authentication.urls")),
-    path("api/v1/users/", include("apps.users.urls")),
     path("api/v1/movies/", include("apps.movies.urls")),
     path("api/v1/genres/", include("apps.genres.urls")),
     path("api/v1/reviews/", include("apps.reviews.urls")),
